@@ -1,0 +1,21 @@
+.bgImg {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    z-index: -1;
+}
+
+.inputs {
+    @apply focus:outline-none focus:ring-0 focus:border-transparent w-full rounded-sm bg-zinc-50 p-[.5rem];
+}
+
+.ticketSubmit {
+    button {
+        transition: .3s;
+
+        &:hover {
+            background-color: #78769ae8;
+        }
+    }
+}
